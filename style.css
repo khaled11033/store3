@@ -1,0 +1,96 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: white;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 2rem auto;
+  max-width: 1200px;
+}
+
+.navigation ul {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+.navigation {
+  text-decoration: none;
+  color: white;
+}
+
+.navigation a:hover {
+  color: red;
+}
+
+hr {
+  opacity: 50%;
+}
+
+.hero {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-direction: column;
+  height: 30vh;
+}
+
+.heroSub {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.name {
+  font-size: 3rem;
+  color: blueviolet;
+}
+
+.title {
+  text-align: left;
+  font-size: 1rem;
+  color: blue;
+}
+
+.aboutMe {
+  display: flex;
+  justify-content: flex-start; /* صححت */
+  align-items: center;
+  margin: 100px auto;
+  max-width: 1200px;
+  gap: 10rem;
+}
+
+.textContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+.textTitle {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 2rem;
+}
+
+.aboutName {
+  color: white;
+}
+
+.aboutTitle {
+  color: aqua;
+}
+
+@media (max-width:1023px)
+{
+  
+}
